@@ -1,0 +1,37 @@
+[
+    {
+        "id": "1d1b73ff-4076-4fe6-a141-117202ef6af0",
+        "name": "paracetomol",
+        "quantity": 30,
+        "expiry_date": "2026-11-27",
+        "notes": "Expire down"
+    },
+    {
+        "id": "cf9ce4be-f6a7-46a7-b042-9083fce0af4b",
+        "name": "Test medicine 2",
+        "quantity": 15,
+        "expiry_date": "2026-11-19",
+        "notes": "keep in cool"
+    },
+    {
+        "id": "05645d5e-a099-40b0-9c93-b614c7aeb212",
+        "name": "Test medicine 3",
+        "quantity": 50,
+        "expiry_date": "2027-05-21",
+        "notes": "dry place"
+    },
+    {
+        "id": "329b0005-6c8a-4e23-a1a8-4009cea4a787",
+        "name": "Test medicine - 3",
+        "quantity": 4,
+        "expiry_date": "2027-03-24",
+        "notes": "Don't take water with it"
+    },
+    {
+        "id": "73843606-8b14-4328-bdfa-961ea13d0583",
+        "name": "Test medicine 4",
+        "quantity": 34,
+        "expiry_date": "2027-05-05",
+        "notes": ""
+    }
+]
